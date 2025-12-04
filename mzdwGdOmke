@@ -1,0 +1,42 @@
+import random
+
+options = ["A", "B", "C", "D"]
+answer = random.choice(options)
+print(f"The answer is: {answer}")
+
+numbers = [1, 2, 3, 4, 5]
+random.shuffle(numbers)
+print(f"The shuffled numbers are: {numbers}")
+
+dice_roll = random.randint(1, 6)
+print(f"The result of the dice roll is: {dice_roll}")
+
+names = ["Alice", "Bob", "Charlie", "David"]
+lucky_person = random.choice(names)
+print(f"The lucky person is: {lucky_person}")
+
+colors = ["Red", "Green", "Blue", "Yellow"]
+random_color = random.choice(colors)
+print(f"The random color is: {random_color}")
+
+array = [random.randint(1, 10) for _ in range(10)]
+print(f"The random array is: {array}")
+
+heads = 0
+tails = 0
+for _ in range(10):
+    coin_flip = random.choice(["Heads", "Tails"])
+    if coin_flip == "Heads":
+        heads += 1
+    else:
+        tails += 1
+print(f"Heads: {heads}, Tails: {tails}")
+
+sentence = "Python is fun!"
+random_index = random.randint(0, len(sentence) - 1)
+random_letter = sentence[random_index]
+print(f"The random letter in the sentence is: {random_letter}")
+
+ages = [random.randint(18, 60) for _ in range(5)]
+average_age = sum(ages) / len(ages)
+print(f"The average age is: {average_age}")
